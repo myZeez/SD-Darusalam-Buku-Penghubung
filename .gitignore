@@ -1,23 +1,78 @@
-/.phpunit.cache
+# Logs & OS artifacts
+*.log
+npm-debug.log
+yarn-error.log
+.DS_Store
+Thumbs.db
+
+# Environment & credentials (keep example only)
+.env
+.env.*
+.env-*
+!.env.example
+/auth.json
+/storage/*.key
+*.key
+*.pem
+*.p12
+*.jks
+
+# Database dumps, backups & local databases
+*.sql
+*.sql.gz
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+/database/backups/
+/database/dumps/
+
+# Sensitive school data (data siswa, data guru, absensi, dokumen & anggaran klien)
+/DATA/
+/data/
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.doc
+*.docx
+/PROPOSAL_DAN_ANGGARAN.md
+/PROPOSAL*.md
+
+# Archives & local release packages
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+/output/
+/tmp/
+
+# Local root assets
+/LOGO SDID.png
+
+# Dependencies & build output
 /node_modules
+/vendor
 /public/build
 /public/hot
 /public/storage
-/storage/*.key
 /storage/pail
-/vendor
-.env
-.env.backup
-.env.production
+
+# IDE, testing & local tooling
 .phpactor.json
 .phpunit.result.cache
-Homestead.json
-Homestead.yaml
-npm-debug.log
-yarn-error.log
-/auth.json
+/.phpunit.cache
 /.fleet
 /.idea
 /.nova
 /.vscode
 /.zed
+/.claude/
+/.codex/
+/.cursor/
+/.agents/
+/CLAUDE.md
+/AGENTS.md
+Homestead.json
+Homestead.yaml
